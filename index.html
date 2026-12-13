@@ -28,141 +28,19 @@
       <div class="privacy-note"><span aria-hidden="true">🔒</span> Thông tin khảo sát được sử dụng cho mục đích thống kê và cải tiến chất lượng đào tạo.</div>
     </section>
 
-    <form id="surveyForm" novalidate>
-      <section class="form-section">
-        <div class="section-heading"><span class="section-number">01</span><div><h2>Thông tin chung</h2><p>Thông tin nhận diện phiếu khảo sát</p></div></div>
-        <div class="field">
-          <label for="studentId">Mã số sinh viên (MSSV) <span class="required">*</span></label>
-          <input id="studentId" name="studentId" type="text" maxlength="30" autocomplete="off" placeholder="Nhập mã số sinh viên" required>
-        </div>
-      </section>
-
-      <section class="form-section">
-        <div class="section-heading"><span class="section-number">02</span><div><h2>Tình hình việc làm</h2><p>Vui lòng chọn phương án phù hợp nhất</p></div></div>
-
-        <fieldset class="question">
-          <legend><span class="q-number">Câu 1.</span> Tại thời điểm khảo sát, tình trạng việc làm của bạn như thế nào? <span class="required">*</span></legend>
-          <div class="options">
-            <label class="option"><input type="radio" name="employmentStatus" value="Đã có việc làm chính thức" required><span>Đã có việc làm chính thức</span></label>
-            <label class="option"><input type="radio" name="employmentStatus" value="Đã được tuyển dụng, đang chờ nhận việc"><span>Đã được tuyển dụng, đang chờ nhận việc</span></label>
-            <label class="option"><input type="radio" name="employmentStatus" value="Đang làm việc bán thời gian"><span>Đang làm việc bán thời gian</span></label>
-            <label class="option"><input type="radio" name="employmentStatus" value="Đang thực tập"><span>Đang thực tập</span></label>
-            <label class="option"><input type="radio" name="employmentStatus" value="Chưa có việc làm"><span>Chưa có việc làm</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="question">
-          <legend><span class="q-number">Câu 2.</span> Nếu đã có việc làm, công việc hiện tại của bạn thuộc lĩnh vực nào? <span class="required">*</span></legend>
-          <p class="hint">Nếu chưa có việc làm, vui lòng chọn “Chưa có việc làm”.</p>
-          <div class="options two-col">
-            <label class="option"><input type="radio" name="jobField" value="Giảng dạy/đào tạo tiếng Anh" required><span>Giảng dạy/đào tạo tiếng Anh</span></label>
-            <label class="option"><input type="radio" name="jobField" value="Biên dịch/phiên dịch"><span>Biên dịch/phiên dịch</span></label>
-            <label class="option"><input type="radio" name="jobField" value="Du lịch, dịch vụ, khách sạn"><span>Du lịch, dịch vụ, khách sạn</span></label>
-            <label class="option"><input type="radio" name="jobField" value="Hành chính, văn phòng, kinh doanh"><span>Hành chính, văn phòng, kinh doanh</span></label>
-            <label class="option"><input type="radio" name="jobField" value="Truyền thông, nội dung số"><span>Truyền thông, nội dung số</span></label>
-            <label class="option"><input type="radio" name="jobField" value="Lĩnh vực khác"><span>Lĩnh vực khác</span></label>
-            <label class="option"><input type="radio" name="jobField" value="Chưa có việc làm"><span>Chưa có việc làm</span></label>
-          </div>
-          <input class="other-input" name="jobFieldOther" type="text" maxlength="200" placeholder="Nếu chọn lĩnh vực khác, vui lòng ghi rõ (không bắt buộc)">
-        </fieldset>
-
-        <fieldset class="question">
-          <legend><span class="q-number">Câu 3.</span> Công việc hiện tại có sử dụng kiến thức, kỹ năng Tiếng Anh được đào tạo không? <span class="required">*</span></legend>
-          <div class="options two-col">
-            <label class="option"><input type="radio" name="englishUse" value="Sử dụng thường xuyên" required><span>Sử dụng thường xuyên</span></label>
-            <label class="option"><input type="radio" name="englishUse" value="Có sử dụng nhưng không thường xuyên"><span>Có sử dụng nhưng không thường xuyên</span></label>
-            <label class="option"><input type="radio" name="englishUse" value="Không sử dụng"><span>Không sử dụng</span></label>
-            <label class="option"><input type="radio" name="englishUse" value="Chưa có việc làm"><span>Chưa có việc làm</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="question">
-          <legend><span class="q-number">Câu 4.</span> Nếu chưa có việc làm, bạn dự kiến khi nào sẽ có việc làm sau tốt nghiệp? <span class="required">*</span></legend>
-          <p class="hint">Nếu đã có việc làm, vui lòng chọn “Đã có việc làm”.</p>
-          <div class="options two-col">
-            <label class="option"><input type="radio" name="expectedEmployment" value="Trong vòng 3 tháng" required><span>Trong vòng 3 tháng</span></label>
-            <label class="option"><input type="radio" name="expectedEmployment" value="Từ 3 đến 6 tháng"><span>Từ 3 đến 6 tháng</span></label>
-            <label class="option"><input type="radio" name="expectedEmployment" value="Từ 6 đến 12 tháng"><span>Từ 6 đến 12 tháng</span></label>
-            <label class="option"><input type="radio" name="expectedEmployment" value="Trên 12 tháng"><span>Trên 12 tháng</span></label>
-            <label class="option"><input type="radio" name="expectedEmployment" value="Chưa xác định"><span>Chưa xác định</span></label>
-            <label class="option"><input type="radio" name="expectedEmployment" value="Đã có việc làm"><span>Đã có việc làm</span></label>
-          </div>
-        </fieldset>
-      </section>
-
-      <section class="form-section">
-        <div class="section-heading"><span class="section-number">03</span><div><h2>Định hướng khởi nghiệp</h2><p>Chia sẻ dự định và những khó khăn của bạn</p></div></div>
-
-        <fieldset class="question">
-          <legend><span class="q-number">Câu 5.</span> Bạn có dự định khởi nghiệp hoặc tự tạo việc làm sau khi tốt nghiệp không? <span class="required">*</span></legend>
-          <div class="options">
-            <label class="option"><input type="radio" name="startupPlan" value="Đã và đang triển khai hoạt động" required><span>Đã và đang triển khai hoạt động</span></label>
-            <label class="option"><input type="radio" name="startupPlan" value="Có dự định và đã có kế hoạch cụ thể"><span>Có dự định và đã có kế hoạch cụ thể</span></label>
-            <label class="option"><input type="radio" name="startupPlan" value="Có ý định nhưng chưa có kế hoạch"><span>Có ý định nhưng chưa có kế hoạch</span></label>
-            <label class="option"><input type="radio" name="startupPlan" value="Chưa có dự định"><span>Chưa có dự định</span></label>
-          </div>
-        </fieldset>
-
-        <fieldset class="question">
-          <legend><span class="q-number">Câu 6.</span> Nếu có dự định, bạn quan tâm đến hình thức/lĩnh vực nào? <span class="required">*</span></legend>
-          <p class="hint">Có thể chọn nhiều phương án.</p>
-          <div class="options">
-            <label class="option"><input type="checkbox" name="startupFields" value="Mở lớp/trung tâm hoặc dạy Tiếng Anh trực tuyến"><span>Mở lớp/trung tâm hoặc dạy Tiếng Anh trực tuyến</span></label>
-            <label class="option"><input type="checkbox" name="startupFields" value="Dạy kèm, gia sư Tiếng Anh"><span>Dạy kèm, gia sư Tiếng Anh</span></label>
-            <label class="option"><input type="checkbox" name="startupFields" value="Dịch thuật, biên phiên dịch tự do"><span>Dịch thuật, biên phiên dịch tự do</span></label>
-            <label class="option"><input type="checkbox" name="startupFields" value="Sáng tạo nội dung, xây dựng kênh truyền thông bằng Tiếng Anh"><span>Sáng tạo nội dung, xây dựng kênh truyền thông bằng Tiếng Anh</span></label>
-            <label class="option"><input type="checkbox" name="startupFields" value="Dịch vụ du lịch, hướng dẫn/hỗ trợ khách quốc tế"><span>Dịch vụ du lịch, hướng dẫn/hỗ trợ khách quốc tế</span></label>
-            <label class="option"><input type="checkbox" name="startupFields" value="Kinh doanh sản phẩm/dịch vụ có sử dụng Tiếng Anh"><span>Kinh doanh sản phẩm/dịch vụ có sử dụng Tiếng Anh</span></label>
-            <label class="option"><input type="checkbox" name="startupFields" value="Hình thức khác"><span>Hình thức khác</span></label>
-            <label class="option"><input type="checkbox" name="startupFields" value="Chưa xác định/Không có dự định"><span>Chưa xác định/Không có dự định</span></label>
-          </div>
-          <input class="other-input" name="startupFieldsOther" type="text" maxlength="200" placeholder="Nếu chọn hình thức khác, vui lòng ghi rõ (không bắt buộc)">
-        </fieldset>
-
-        <fieldset class="question">
-          <legend><span class="q-number">Câu 7.</span> Khó khăn lớn nhất khiến bạn chưa mạnh dạn khởi nghiệp hoặc tự tạo việc làm là gì? <span class="required">*</span></legend>
-          <p class="hint">Có thể chọn nhiều phương án.</p>
-          <div class="options">
-            <label class="option"><input type="checkbox" name="startupDifficulties" value="Thiếu kinh nghiệm chuyên môn và kỹ năng thực tế"><span>Thiếu kinh nghiệm chuyên môn và kỹ năng thực tế</span></label>
-            <label class="option"><input type="checkbox" name="startupDifficulties" value="Chưa đủ năng lực Tiếng Anh đáp ứng công việc"><span>Chưa đủ năng lực Tiếng Anh đáp ứng công việc</span></label>
-            <label class="option"><input type="checkbox" name="startupDifficulties" value="Thiếu vốn hoặc nguồn lực"><span>Thiếu vốn hoặc nguồn lực</span></label>
-            <label class="option"><input type="checkbox" name="startupDifficulties" value="Thiếu khách hàng, đối tác và cơ hội thị trường"><span>Thiếu khách hàng, đối tác và cơ hội thị trường</span></label>
-            <label class="option"><input type="checkbox" name="startupDifficulties" value="Thiếu kiến thức kinh doanh, quản lý"><span>Thiếu kiến thức kinh doanh, quản lý</span></label>
-            <label class="option"><input type="checkbox" name="startupDifficulties" value="Chưa có ý tưởng hoặc chưa có nhu cầu"><span>Chưa có ý tưởng hoặc chưa có nhu cầu</span></label>
-            <label class="option"><input type="checkbox" name="startupDifficulties" value="Khác"><span>Khác</span></label>
-          </div>
-          <input class="other-input" name="startupDifficultiesOther" type="text" maxlength="200" placeholder="Nếu chọn khác, vui lòng ghi rõ (không bắt buộc)">
-        </fieldset>
-      </section>
-
-      <section class="form-section">
-        <div class="section-heading"><span class="section-number">04</span><div><h2>Nhu cầu hỗ trợ</h2><p>Nhà trường có thể hỗ trợ bạn như thế nào?</p></div></div>
-        <fieldset class="question">
-          <legend><span class="q-number">Câu 8.</span> Bạn mong muốn Nhà trường hỗ trợ gì để nâng cao cơ hội việc làm và khởi nghiệp? <span class="required">*</span></legend>
-          <p class="hint">Có thể chọn nhiều phương án.</p>
-          <div class="options">
-            <label class="option"><input type="checkbox" name="supportNeeds" value="Kết nối, giới thiệu việc làm và thực tập"><span>Kết nối, giới thiệu việc làm và thực tập</span></label>
-            <label class="option"><input type="checkbox" name="supportNeeds" value="Bồi dưỡng kỹ năng giao tiếp, phỏng vấn và Tiếng Anh chuyên ngành"><span>Bồi dưỡng kỹ năng giao tiếp, phỏng vấn và Tiếng Anh chuyên ngành</span></label>
-            <label class="option"><input type="checkbox" name="supportNeeds" value="Tập huấn kỹ năng dạy học, dịch thuật và làm việc tự do"><span>Tập huấn kỹ năng dạy học, dịch thuật và làm việc tự do</span></label>
-            <label class="option"><input type="checkbox" name="supportNeeds" value="Hướng dẫn xây dựng mô hình kinh doanh/khởi nghiệp"><span>Hướng dẫn xây dựng mô hình kinh doanh/khởi nghiệp</span></label>
-            <label class="option"><input type="checkbox" name="supportNeeds" value="Kết nối khách hàng, doanh nghiệp và đối tác"><span>Kết nối khách hàng, doanh nghiệp và đối tác</span></label>
-            <label class="option"><input type="checkbox" name="supportNeeds" value="Khác"><span>Khác</span></label>
-          </div>
-          <input class="other-input" name="supportNeedsOther" type="text" maxlength="200" placeholder="Nếu chọn khác, vui lòng ghi rõ (không bắt buộc)">
-        </fieldset>
-        <div class="field">
-          <label for="comments">Ý kiến/đề xuất khác <span class="optional">(nếu có)</span></label>
-          <textarea id="comments" name="comments" rows="4" maxlength="2000" placeholder="Bạn có thể chia sẻ thêm ý kiến tại đây..."></textarea>
-        </div>
-      </section>
-
-      <div class="submit-area">
-        <p class="required-note"><span class="required">*</span> Câu hỏi bắt buộc</p>
-        <button id="submitButton" type="submit"><span>Gửi phiếu khảo sát</span><span aria-hidden="true">→</span></button>
-        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
-        <p class="thanks">TRÂN TRỌNG CẢM ƠN SỰ HỢP TÁC CỦA BẠN!</p>
-      </div>
-    </form>
+    <div class="google-form-container" style="width:100%; overflow:hidden; margin:20px 0;">
+  <iframe
+    src="https://docs.google.com/forms/d/e/1FAIpQLSeJ5i8AxMQlBeJaq-2jhC-IQFdPL4YW5Boyl0XlSsSAk6AlEw/viewform?embedded=true"
+    width="100%"
+    height="3500"
+    frameborder="0"
+    marginheight="0"
+    marginwidth="0"
+    style="border:none; max-width:100%;"
+    title="Phiếu khảo sát tình hình việc làm và định hướng khởi nghiệp">
+    Loading…
+  </iframe>
+</div>
     <footer>Trường Cao đẳng Công nghệ Thủ Đức · Khảo sát sinh viên chuyên ngành Tiếng Anh</footer>
   </main>
   <script src="config.js"></script>
